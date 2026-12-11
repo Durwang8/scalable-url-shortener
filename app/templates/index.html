@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shortly - URL Shortener</title>
+
+    <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">Shortly<span>.</span></div>
+        <div class="nav-label">URL Shortener</div>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <span class="tag">SIMPLE URL MANAGEMENT</span>
+
+            <h1>Shorten your long URLs.</h1>
+
+            <p>
+                Make your links shorter, cleaner and easier to share.
+            </p>
+
+            <div class="url-card">
+                <label for="long-url">Paste your long URL</label>
+
+                <input
+                    type="url"
+                    id="long-url"
+                    placeholder="https://example.com/your/very/long/url"
+                >
+                
+                <div class="expiry-section">
+                    <label for="expiry-option">Link expiration</label>
+
+                    <select id="expiry-option">
+                        <option value="never">Never expires</option>
+                        <option value="1h">1 hour</option>
+                        <option value="24h">24 hours</option>
+                        <option value="7d">7 days</option>
+                        <option value="custom">Custom date and time</option>
+                    </select>
+
+                    <input
+                        type="datetime-local"
+                        id="custom-expiry"
+                        class="hidden"
+                    >
+                </div>
+
+                <button id="shorten-btn">
+                    Shorten URL →
+                </button>
+
+                <p id="error-message"></p>
+
+                <div id="result-container" class="hidden">
+                    <label>Your shortened URL</label>
+
+                    <div class="result-box">
+                        <a id="short-url" href="#" target="_blank"></a>
+                        <button id="copy-btn">Copy</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="features">
+                <span>✓ Fast</span>
+                <span>✓ Simple</span>
+                <span>✓ Reliable</span>
+            </div>
+        </section>
+
+    </main>
+
+    <script src="/static/js/script.js"></script>
+</body>
+</html>
